@@ -1,0 +1,5 @@
+issue,lab,image,condition,metric,value
+Duplicate,Westhaven,IHC_NEG_02.tif,Negative,dab_area_pct,32.7134
+Duplicate,Northbridge,IHC_NEG_01.tif,Negative,dab_area_pct,0.0036
+Missing value,Northbridge,IHC_NEG_02.tif,Negative,dab_area_pct,
+Invalid IHC percentage,Westhaven,IHC_TRT_03.tif,Treated,dab_area_pct,140.0000

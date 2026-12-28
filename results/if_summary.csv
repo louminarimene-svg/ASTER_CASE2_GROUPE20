@@ -1,0 +1,10 @@
+lab,condition,count,mean,std,min,max
+Independent,Negative,1,1.578,,1.578,1.578
+Independent,Positive,1,64.045,,64.045,64.045
+Independent,Treated,1,28.813,,28.813,28.813
+Northbridge,Negative,1,25.9858,,25.9858,25.9858
+Northbridge,Positive,1,25.9858,,25.9858,25.9858
+Northbridge,Treated,1,25.9858,,25.9858,25.9858
+Westhaven,Negative,1,1.5784,,1.5784,1.5784
+Westhaven,Positive,1,64.045,,64.045,64.045
+Westhaven,Treated,1,28.8132,,28.8132,28.8132
