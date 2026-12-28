@@ -1,0 +1,18 @@
+# Fichier interne non publiable
+INTERNAL_NOTE.txt
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Google Colab / Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires Windows et macOS
+Thumbs.db
+.DS_Store
+~$*
+
+# Fichiers temporaires
+*.tmp
+*.bak
